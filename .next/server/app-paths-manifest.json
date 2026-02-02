@@ -1,0 +1,7 @@
+{
+  "/builders/[id]/page": "app/builders/[id]/page.js",
+  "/builders/page": "app/builders/page.js",
+  "/commercial/page": "app/commercial/page.js",
+  "/favicon.ico/route": "app/favicon.ico/route.js",
+  "/page": "app/page.js"
+}
